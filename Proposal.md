@@ -55,12 +55,12 @@ We want to focus on a user experience that is easy to use for a large audience o
 - Give the user the ability to drag and drop pictures from their library onto the Web-App
 - The app should be usable from phones
 
-In Scope
+## In Scope
 - Building a responsive Web App in a JavaScript/TypeScript framework
 - Designing an easy to use interface with good sharing functionality
 - Dark to Light Photo-quality enhancement by using newly published Machine Learning algorithms
 
-Out of Scope
+## Out of Scope
 - Making a corresponding native phone-app
 - Designing an advanced photo-editing interface
 - Developing new algorithms from scratch
