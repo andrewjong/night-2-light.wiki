@@ -1,0 +1,1 @@
+This page clearly defines the feature requirements of what **must** be in the application (shall) vs. what features are optional (should).
