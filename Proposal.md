@@ -2,8 +2,10 @@
 
 Project:
 Night to Light Photo Conversion
+
 Project Time-frame:
 10 September 2018 to 10 December 2018
+
 Summary:
 A web app that lets users upload dark, night time photos and convert them to bright, well lit photos.
 
