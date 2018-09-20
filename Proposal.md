@@ -1,4 +1,4 @@
-Project Proposal
+# Project Proposal
 ## Project Information
 
 Project:
@@ -58,14 +58,14 @@ Open source codebase on GitHub
 Written tutorial with pictures on how to use the application
 Screenshots of application features
 Documentation of the application
-Risks and Rewards
+## Risks and Rewards
 What are the main risks of this project?
 
 There are significant technical difficulties in implementing the machine learning algorithm. This will be a risk because one person on our team has much experience with the relevant tools and technologies. Although the others will learn, we will certainly make some mistakes and suboptimal choices. We will address this risk by scoping the project such that we have enough time to train and to review the design and implementation.
 The schedule for this project is very short. We will manage this by planning a conservatively scoped functional core and series of functional enhancements that can be individually slipped to later releases if needed.
 The machine learning algorithm does not work as well as claimed. If this happens, the risk is not too significant as the main goals of this project is the learning experience. We would still learn how to integrate the algorithm even if the algorithm itself does not perform well.
 There can be risks in designing a Web-App that provides a good user experience, because it can be hard for Software Developers to design applications for most people. We will be communicating, maybe surveying with our target audience to address whether they or not they have concerns or improvements to our Design and User Experience
-What are the main rewards if this project succeeds?
+## What are the main rewards if this project succeeds?
 We want to keep our application ad-free and open source; thus the main rewards will be the learning experience from doing a group project in an Agile framework, alongside learning more about Machine Learning implementation, and earning a good grade on the project and the class.
 
 
